@@ -1,0 +1,42 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.1;
+  font-weight: 400;
+  font-size: 17px;
+  color: rgb(48, 47, 47);
+}
+
+body {
+  margin: 0;
+  background-color: #1d1d1d;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  color: rgb(202, 191, 117);
+}
+
+h2 {
+  background-color: rgb(202, 202, 202);
+  color: rgb(32, 32, 32);
+  border-radius: 10px;
+  font-display: center;
+}
+
+h3 {
+  color: rgb(202, 191, 117);
+  border-radius: 6px;
+}
+
+img {
+  border-radius: 150px;
+}
+
+
+
+
+
+
